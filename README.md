@@ -248,9 +248,7 @@ This project is open source and available under the MIT License.
 
 ## Contact
 
-For support, email tm344556@gmail.
-
-com or visit the website.
+For support, email tm344556@gmail.com or visit the website.
 
 ---
 
