@@ -181,7 +181,10 @@ The frontend will run on `http://localhost:3000`
 - `GET /api/admin/analytics/hotels` - Hotel analytics
 
 ## Pages
-
+<img width="1658" height="718" alt="Screenshot 2026-04-29 103902" src="https://github.com/user-attachments/assets/69bf2b7f-a1a0-4a73-bfa5-680a744c237f" />
+<img width="448" height="736" alt="Screenshot 2026-04-29 103821" src="https://github.com/user-attachments/assets/bdf7e538-53b4-4c6b-b329-ac9cf2b63626" />
+<img width="1761" height="841" alt="Screenshot 2026-04-29 103805" src="https://github.com/user-attachments/assets/b37a3935-6fcb-498b-aa9b-16f31954f328" />
+<img width="1827" height="825" alt="Screenshot 2026-04-29 103725" src="https://github.com/user-attachments/assets/8abf51af-fcec-464a-90e2-ad95447cbdd2" />
 ### Frontend Pages
 - **Home** (`/`) - Landing page with features and statistics
 - **Flights** (`/flights`) - Flight booking page
@@ -245,7 +248,9 @@ This project is open source and available under the MIT License.
 
 ## Contact
 
-For support, email support@ixigo.com or visit the website.
+For support, email tm344556@gmail.
+
+com or visit the website.
 
 ---
 
